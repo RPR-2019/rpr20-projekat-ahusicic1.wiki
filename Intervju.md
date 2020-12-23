@@ -6,3 +6,9 @@
 6. Da li radnik može promijeniti svoje radno vrijeme?
 7. Ako je odgovor na prethodno pitanje da, na koji način i koliko često?
 8. Postoje li neki posebni slučajevi u kojima je dopušteno da radnik odstupa od uobičajenog radnog vremena?
+9. Koje informacije je neophodno da aplikacija ima?
+10. Treba li onemogućiti da odgovorna osoba postavi nevalidno radno vrijeme ili npr. prijavu korisnika sa nevalidnim podacima?
+11. Šta zapravo sve posmatrate kao nevalidne podatke?
+12. Da li se izgled treba formirati isključivo na osnovu potojećih predložaka ili korisnik može npr. za sebe birati izgled, npr. mijenjati boju i slično?
+13. Da li je zamišljeno da se vidi vrijeme dolaska/odlaska s posla za npr. samo taj dan i sve radnike, ili je zamišljeno da svaki radnik ima svoj 'profil' na kojem se vidi neka njegova 'historija' vremena dolaska/odlaska s posla (koja ide unazad onoliko koliko je odgovor na 5. pitanje) ili pak neka 3. opcija (ako da, onda koja) ?
+14. Postoje li neke informacije koje su neophodne i ne mogu se izostaviti (ako da, koje) ?
